@@ -1,8 +1,9 @@
-# graph-lcb
+<h1 align="center">graph-lcb</h1>
 
-A local command-line tool for managing a JSON-backed graph with customizable
-entity and edge types. The workspace is stored in `.graph/` under the current
-working directory.
+<p align="center">
+  A local command-line tool for managing a JSON-backed graph
+  with customizable entity and edge types. The workspace is stored in <code>.graph/</code> under the current working directory.
+</p>
 
 ![](docs/assets/1.png)
 ![](docs/assets/2.png)
@@ -412,6 +413,8 @@ cat records.jsonl | graph import -
 ```
 
 ### `graph extract`
+
+![](docs/extractors.svg)
 
 The Markdown extractor is the **only extractor currently supported**. Tree-sitter
 extraction is not available yet; additional extractors are planned.
